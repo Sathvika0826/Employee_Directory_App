@@ -1,0 +1,47 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badge-engineering {
+  background: linear-gradient(135deg, #667eea33, #764ba233);
+  color: #667eea;
+  border: 1px solid #667eea44;
+}
+
+.badge-design {
+  background: linear-gradient(135deg, #f093fb33, #f5576c33);
+  color: #f5576c;
+  border: 1px solid #f5576c44;
+}
+
+.badge-marketing {
+  background: linear-gradient(135deg, #4facfe33, #00f2fe33);
+  color: #4facfe;
+  border: 1px solid #4facfe44;
+}
+
+.badge-hr {
+  background: linear-gradient(135deg, #43e97b33, #38f9d733);
+  color: #2ecc71;
+  border: 1px solid #2ecc7144;
+}
+
+.badge-finance {
+  background: linear-gradient(135deg, #fa709a33, #fee14033);
+  color: #e67e22;
+  border: 1px solid #e67e2244;
+}
+
+.badge-default {
+  background: linear-gradient(135deg, #a8a8a833, #c0c0c033);
+  color: #888;
+  border: 1px solid #88888844;
+}
